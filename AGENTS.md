@@ -1,9 +1,23 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Projet : Quiz Nuit de l'Info (entraînement)
 
-## This is NOT the Next.js you know
+## Description
+Un petit quiz de 3 questions sur la Nuit de l'Info, avec un score à la fin.
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+## Technologies
+- Next.js (App Router), TypeScript, Tailwind CSS
+- Pas de base de données
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+## Structure
+- app/page.tsx : page d'accueil
+- app/quiz/page.tsx : page du quiz
 
-<!-- END:nextjs-agent-rules -->
+## Règles
+- Code simple et lisible, pour des débutants. Commentaires courts en français.
+- Tout le texte affiché sur le site est en français.
+- Design épuré : fond clair, peu de couleurs, beaucoup d'espace, adapté au mobile.
+- Ne modifie QUE les fichiers nécessaires à la tâche demandée.
+- N'installe aucune nouvelle dépendance sans demander.
+- Ne fais jamais de git commit ni de git push : c'est l'humain qui s'en charge.
+- Après une modification, lance `npm run build` et corrige les erreurs éventuelles.
+- Réponses courtes : explique en 3 lignes maximum ce que tu as changé.
+
